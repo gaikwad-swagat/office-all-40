@@ -1,0 +1,85 @@
+Tue Dec 15 20:10:36 PST 2026
+DESKTOP-0V8SB8J
+swagat
+ 20:12:19 up 4 min,  1 user,  load average: 0.05, 0.08, 0.03
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.40.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         238G  101G  138G  43% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.4G  955G   1% /
+none            1.9G   32K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  3.3M  1.9G   1% /init
+none            1.9G  476K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             238G  101G  138G  43% /mnt/c
+E:\             100G  918M  100G   1% /mnt/e
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.9G     0  1.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           387M   12K  387M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       444Mi       3.3Gi       4.0Mi       129Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+    PID TTY          TIME CMD
+    307 pts/0    00:00:00 bash
+    592 pts/0    00:00:00 ps
+top - 20:15:46 up 8 min,  1 user,  load average: 0.00, 0.03, 0.01
+Tasks:  26 total,   1 running,  25 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.0 us,  2.0 sy,  0.0 ni, 93.9 id,  2.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3863.3 total,   3366.0 free,    456.3 used,    171.8 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3406.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24188  15396  11588 S   0.0   0.4   0:01.38 systemd
+      2 root      20   0    3760   2336   2204 S   0.0   0.1   0:00.02 init-sy+
+      3 root      20   0    3612   2096   2004 S   0.0   0.1   0:00.00 init-wa+
+      8 root      20   0    3760   2104   2004 S   0.0   0.1   0:00.00 init
+     54 root      19  -1   50684  17564  16288 S   0.0   0.4   0:00.33 systemd+
+     93 systemd+  20   0   22416  14468  11976 S   0.0   0.4   0:00.25 systemd+
+    101 root      20   0   34664  11944   9224 S   0.0   0.3   0:00.52 systemd+
+    116 root      20   0    2888   1948   1820 S   0.0   0.0   0:00.08 chronyd+
+    117 root      20   0    4472   3092   2844 S   0.0   0.1   0:00.01 cron
+    118 message+  20   0    8804   5356   4672 S   0.0   0.1   0:00.08 dbus-da+
+    135 root      20   0   44100  29772  14640 S   0.0   0.8   0:00.35 network+
+    153 root      20   0   18420   9392   8160 S   0.0   0.2   0:00.14 systemd+
+    157 root      20   0 1792300  14964  12552 S   0.0   0.4   0:00.14 wsl-pro+
+    180 syslog    20   0  220548   5964   4664 S   0.0   0.2   0:00.11 rsyslogd
+    229 _chrony   20   0   20516   7832   7000 S   0.0   0.2   0:00.06 chronyd
+    248 _chrony   20   0   12096   2444   1800 S   0.0   0.1   0:00.00 chronyd
+    267 root      20   0  123464  32648  18032 S   0.0   0.8   0:00.31 unatten+
+    270 root      20   0    5492   2716   2532 S   0.0   0.1   0:00.02 agetty
+    303 root      20   0    3764   1304   1176 S   0.0   0.0   0:00.00 Session+
+    304 root      20   0    3832   1228   1032 S   0.0   0.0   0:00.23 Relay(3+
+    307 swagat    20   0    6268   5540   3864 S   0.0   0.1   0:00.29 bash
+    308 root      20   0    8652   5572   4724 S   0.0   0.1   0:00.02 login
+    369 swagat    20   0   22344  13612  10992 S   0.0   0.3   0:00.24 systemd
+    373 swagat    20   0   22924   4132   2128 S   0.0   0.1   0:00.00 (sd-pam)
+    401 swagat    20   0    6136   5408   3864 S   0.0   0.1   0:00.06 bash
+    663 swagat    20   0    8036   5508   3528 R   0.0   0.1   0:00.01 top
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+udp   UNCONN 0      0         127.0.0.54:53        0.0.0.0:*          
+udp   UNCONN 0      0      127.0.0.53%lo:53        0.0.0.0:*          
+udp   UNCONN 0      0          127.0.0.1:323       0.0.0.0:*          
+udp   UNCONN 0      0          127.0.0.1:323       0.0.0.0:*          
+udp   UNCONN 0      0              [::1]:323          [::]:*          
+udp   UNCONN 0      0              [::1]:323          [::]:*          
+tcp   LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*          
+tcp   LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*          
+PING google.com (142.250.143.101) 56(84) bytes of data.
+64 bytes from pt-in-f101.1e100.net (142.250.143.101): icmp_seq=1 ttl=113 time=6.74 ms
+64 bytes from pt-in-f101.1e100.net (142.250.143.101): icmp_seq=2 ttl=113 time=8.51 ms
+
+--- google.com ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1002ms
+rtt min/avg/max/mdev = 6.737/7.625/8.514/0.888 ms
+total 8
+drwxrwxrwx 1 swagat swagat  512 Dec 15 20:13 .
+drwxrwxrwx 1 swagat swagat  512 Dec 15 20:08 ..
+-rwxrwxrwx 1 swagat swagat    0 Dec 15 20:13 full
+-rwxrwxrwx 1 swagat swagat 5031 Dec 15 20:17 full-report.txt
+report ok
